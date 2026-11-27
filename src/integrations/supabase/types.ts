@@ -38,6 +38,45 @@ export type Database = {
         }
         Relationships: []
       }
+      voxaf_access_keys: {
+        Row: {
+          activated_at: string | null
+          created_at: string
+          duration_days: number | null
+          expires_at: string | null
+          id: string
+          key_hash: string
+          key_hint: string
+          last_used_at: string | null
+          paused_at: string | null
+          status: string
+        }
+        Insert: {
+          activated_at?: string | null
+          created_at?: string
+          duration_days?: number | null
+          expires_at?: string | null
+          id?: string
+          key_hash: string
+          key_hint: string
+          last_used_at?: string | null
+          paused_at?: string | null
+          status?: string
+        }
+        Update: {
+          activated_at?: string | null
+          created_at?: string
+          duration_days?: number | null
+          expires_at?: string | null
+          id?: string
+          key_hash?: string
+          key_hint?: string
+          last_used_at?: string | null
+          paused_at?: string | null
+          status?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
