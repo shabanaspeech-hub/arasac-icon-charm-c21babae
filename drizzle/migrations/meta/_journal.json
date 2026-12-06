@@ -8,6 +8,13 @@
       "when": 1795755708369,
       "tag": "0000_create_voxaf_access_keys",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796549555318,
+      "tag": "0001_license_device_binding_and_admin_sessions",
+      "breakpoints": true
     }
   ]
 }

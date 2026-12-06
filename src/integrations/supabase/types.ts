@@ -22,6 +22,7 @@ export type Database = {
           full_name: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -42,6 +43,7 @@ export type Database = {
         Row: {
           activated_at: string | null
           created_at: string
+          device_hash: string | null
           duration_days: number | null
           expires_at: string | null
           id: string
@@ -51,9 +53,11 @@ export type Database = {
           paused_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           activated_at?: string | null
           created_at?: string
+          device_hash?: string | null
           duration_days?: number | null
           expires_at?: string | null
           id?: string
@@ -66,6 +70,7 @@ export type Database = {
         Update: {
           activated_at?: string | null
           created_at?: string
+          device_hash?: string | null
           duration_days?: number | null
           expires_at?: string | null
           id?: string
@@ -77,12 +82,62 @@ export type Database = {
         }
         Relationships: []
       }
+      voxaf_admin_pin_attempts: {
+        Row: {
+          blocked_until: string | null
+          failure_count: number
+          ip_hash: string
+          window_started_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          blocked_until?: string | null
+          failure_count?: number
+          ip_hash: string
+          window_started_at?: string
+        }
+        Update: {
+          blocked_until?: string | null
+          failure_count?: number
+          ip_hash?: string
+          window_started_at?: string
+        }
+        Relationships: []
+      }
+      voxaf_admin_sessions: {
+        Row: {
+          created_at: string
+          expires_at: string
+          last_used_at: string
+          token_hash: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          expires_at: string
+          last_used_at?: string
+          token_hash: string
+        }
+        Update: {
+          created_at?: string
+          expires_at?: string
+          last_used_at?: string
+          token_hash?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      record_voxaf_admin_pin_attempt: {
+        Args: { p_ip_hash: string; p_succeeded: boolean }
+        Returns: {
+          failure_count: number
+          is_blocked: boolean
+        }[]
+      }
     }
     Enums: {
       [_ in never]: never

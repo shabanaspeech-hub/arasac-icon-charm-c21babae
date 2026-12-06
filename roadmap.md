@@ -12,3 +12,4 @@
 - [ ] Verify key expiration, online pause behavior, and offline grace
 - [ ] Android native folder, API 36, mic permission, icon/splash (needs user's computer: npx cap add android)
 - [ ] Capacitor Phase 2–4 (awaiting approval)
+- [ ] Assess and connect the Lovable store at https://store.speechtherapys.com/ for automatic paid-order license delivery; blocked until the store project is accessible.
