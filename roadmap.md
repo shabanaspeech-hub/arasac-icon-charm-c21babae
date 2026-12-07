@@ -7,9 +7,9 @@
 - [x] Unlock all folders for now
 - [x] Mobile keyboard fills screen; logo/settings only on home
 - [x] Capacitor Phase 1 config (app ID in.speechtherapys.voxafia)
-- [ ] Server-checked access keys: 7-day, extended, and unlimited access
-- [ ] Owner-only key creation, pause/resume, and extension controls (waiting for owner's sign-in email)
-- [ ] Verify key expiration, online pause behavior, and offline grace
+- [ ] Complete server-checked customer access (7-day, extended, unlimited) with one-installation binding
+- [ ] Complete PIN-protected owner key controls and owner-only no-key access (server-verified)
+- [ ] Verify owner bypass, customer expiration, pause behavior, and offline grace
 - [ ] Android native folder, API 36, mic permission, icon/splash (needs user's computer: npx cap add android)
 - [ ] Capacitor Phase 2–4 (awaiting approval)
 - [ ] Assess and connect the Lovable store at https://store.speechtherapys.com/ for automatic paid-order license delivery; blocked until the store project is accessible.
