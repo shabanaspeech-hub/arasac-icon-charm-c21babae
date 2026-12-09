@@ -12,4 +12,5 @@
 - [ ] Verify owner bypass, customer expiration, pause behavior, and offline grace
 - [ ] Android native folder, API 36, mic permission, icon/splash (needs user's computer: npx cap add android)
 - [ ] Capacitor Phase 2–4 (awaiting approval)
-- [ ] Assess and connect the Lovable store at https://store.speechtherapys.com/ for automatic paid-order license delivery; blocked until the store project is accessible.
+- [x] Manual store fulfillment for now: create license keys in VOXAFIA and send them to customers.
+- [ ] Optional later: automate paid-order license delivery from https://store.speechtherapys.com/ after store-project access is available.
